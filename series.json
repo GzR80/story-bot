@@ -1,0 +1,83 @@
+{
+ "next": 0,
+ "series": {
+  "title": "The House With No Door",
+  "characters": [
+   {
+    "name": "Mia",
+    "shirt": "#eb5a82",
+    "hair": "#5a3220"
+   },
+   {
+    "name": "Leo",
+    "shirt": "#50aa8c",
+    "hair": "#1e1e1e"
+   }
+  ],
+  "parts": [
+   {
+    "scenes": [
+     {
+      "place": "town",
+      "night": false,
+      "characters": [
+       "Mia"
+      ],
+      "speaker": "narrator",
+      "mood": "normal",
+      "text": "I moved to Maple Town on Monday. By Friday, I knew something was wrong."
+     },
+     {
+      "place": "house",
+      "night": false,
+      "characters": [],
+      "speaker": "narrator",
+      "mood": "normal",
+      "text": "Across the street stood a yellow house. It had windows, but no door."
+     },
+     {
+      "place": "house",
+      "night": true,
+      "characters": [
+       "Mia"
+      ],
+      "speaker": "narrator",
+      "mood": "scared",
+      "text": "Every night at nine, one light turned on inside."
+     },
+     {
+      "place": "school",
+      "night": false,
+      "characters": [
+       "Mia",
+       "Leo"
+      ],
+      "speaker": "Leo",
+      "mood": "scared",
+      "text": "Don't look at it. The last kid who waved back vanished from our class photo."
+     },
+     {
+      "place": "room",
+      "night": true,
+      "characters": [
+       "Mia"
+      ],
+      "speaker": "narrator",
+      "mood": "normal",
+      "text": "I thought he was joking. Then someone in that window waved at me."
+     },
+     {
+      "place": "house",
+      "night": true,
+      "characters": [
+       "Mia"
+      ],
+      "speaker": "narrator",
+      "mood": "scared",
+      "text": "And she was wearing my face."
+     }
+    ]
+   }
+  ]
+ }
+}
